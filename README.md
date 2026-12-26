@@ -1,2 +1,3 @@
 # JavaScript
-JavaScript source codes 
+A code repo for JavaScript
+
